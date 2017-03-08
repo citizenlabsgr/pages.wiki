@@ -5,14 +5,19 @@ We express our brand through a visual language built around key values of who we
 ## Values
 
 Open
+
  Community
+
 Civic Tech
 
 ## Color
 
 Orange
+
 Seafoam
+
 White
+
 Black
 
 ## Type
